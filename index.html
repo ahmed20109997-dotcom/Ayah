@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>مفاجأة 🎂</title>
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: white;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        margin-top: 100px;
+    }
+    input {
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+        outline: none;
+    }
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff4d6d;
+        color: white;
+        cursor: pointer;
+    }
+    #content {
+        display: none;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container" id="login">
+    <h1>🎂 مفاجأة خاصة 🎂</h1>
+    <p>إذا كنتِ آيه... دخّلي كلمة السر 👀</p>
+    <input type="password" id="password" placeholder="كلمة السر">
+    <br><br>
+    <button onclick="checkPassword()">دخول</button>
+</div>
+
+<div id="content">
+    <h1>🎉 عيد ميلاد سعيد يا آيه 🎉</h1>
+    <p>
+        كل سنة وانتي طيبة 🤍<br><br>
+        وجودك معنا له طعم مختلف، وضحكتك دايم تغيّر الجو 😄<br><br>
+        أتمنى لك سنة مليانة فرح ونجاح وتحقيق كل اللي تتمنيه ✨<br><br>
+        هذا شي بسيط… بس انتي تستاهلين أكثر 💫
+    </p>
+
+    <button onclick="showMessage()">اضغطي هنا 🎁</button>
+
+    <p id="extra" style="display:none; margin-top:20px;">
+        😏 المفاجأة الحقيقية؟<br>
+        أنتِ من أجمل الناس اللي عرفناهم ❤️
+    </p>
+</div>
+
+<script>
+function checkPassword() {
+    var pass = document.getElementById("password").value;
+    if (pass === "ayah2026") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("غلط 👀 جربي مرة ثانية");
+    }
+}
+
+function showMessage() {
+    document.getElementById("extra").style.display = "block";
+}
+</script>
+
+</body>
+</html>
